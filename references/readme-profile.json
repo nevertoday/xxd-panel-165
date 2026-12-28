@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 165｜Central Torn-paper Reveal Collage: tears one vertical, irregular rip down the centre of a wide pale fibre-paper sheet, with real deckled edges, curling, layered thickness and soft shadows, and rebuilds the photo's most recognisable subject inside the gap from simplified geometric colour blocks and layered cut shapes, with a key part sometimes breaking out past the torn edge. Light, clear palette of 2–4 brightened colours from the photo on warm white or pale grey paper, very large whitespace and a few quiet words near the tear. Centred layout. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-165 or asks for torn-paper reveal, ripped-paper window or paper-tear collage from a photo.",
-  "short_description": "中央撕纸揭景志：在纸面正中撕开一道毛边裂缝，用几何色块在缝里重新拼出照片主体",
+  "short_description": "正中竖裂缝·几何色块拼贴·开窗纸艺匣：在纸面正中撕开一道毛边裂缝，用几何色块在缝里重新拼出照片主体",
   "zh-CN": {
-    "name": "中央撕纸揭景志",
+    "name": "正中竖裂缝·几何色块拼贴·开窗纸艺匣",
+    "old_name": "中央撕纸揭景志",
+    "open": "大半张画面被米白厚纸遮住，正中竖着撕开一道毛边缝。原图化成色块，藏在裂缝里。",
+    "points": [
+      {
+        "title": "字替画面分了动静",
+        "text": "水边海鸥那张，原照里戴眼镜的人低头站着，满天都是海鸥。画里把人留在缝里，海鸥飞出纸边。右侧英文写着「飞翔与寂静之间」，正好点破缝里外的动静反差。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "变了材质还是那朵云",
+        "text": "笑脸白云那张，云和两只黑笔小手被撕口隔开了。蓝天和云换成缝里的纸片，小手留在白纸上。笑脸没变，还是那朵云。两只手搭在撕口外，看着就像云扒着纸边往外伸手。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "让主体的一小截越过撕口，搭到白纸上：车尾翼、花束或翅膀，压住毛边一点就够。有了这处遮挡，眼睛马上分得出哪层纸在上、哪层在下，平平一张画就有了厚度。",
+    "trick_prompt": "浅色纤维纸中央撕开纵向毛边裂缝，缝内用原图2到4种颜色做几何分层拼贴，关键局部可穿出裂口，保留大片留白与纸纹。",
+    "when": "轮廓利落、带往外伸细节的照片：飞鸟、载满花的单车，或侧停的车。",
     "tagline": "在一张浅色纸正中撕开一道裂缝，照片主角用几何色块从缝里露出来。",
     "look": "大面积暖白或浅灰白的纤维纸中央，有一道竖着的不规则撕裂缝，毛边、卷曲、纸张厚度和柔和阴影都看得见。缝里不是照片原景，而是用简化轮廓和分层几何色块重新拼出的主体，关键部分偶尔会探出撕口。颜色从照片取 2–4 种，提亮去灰，浅而清透。裂缝周围留着大片空纸，少量字词安静地放在留白或裂缝旁边。",
     "traits": [
