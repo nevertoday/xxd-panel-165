@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 165｜Central Torn-paper Reveal Collage
+# XXD Panel 165｜Central Tear · Geometric Colour Collage · Windowed Paper Box
 
 **Tears a gap down the middle of a pale sheet of paper and reveals the star of your photo inside in geometric colour blocks.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Warm white paper covers most of each design, split by a ragged vertical tear down the centre. Inside the opening, the source photo becomes layered blocks of colour.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The words set stillness against motion"><br><strong>The words set stillness against motion</strong><br>In the waterside gull image, a person in glasses stands with their head lowered while gulls fill the sky. The person stays inside the tear; the gulls fly beyond the paper edge. The words “between flight and silence” on the right name the contrast between movement and stillness.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="Same cloud, new material"><br><strong>Same cloud, new material</strong><br>In the smiling cloud image, the tear separates the cloud from its two little black drawn hands. The blue sky and cloud become paper shapes inside the opening, while the hands remain on the white paper. The smile stays the same, and the hands reach over the torn edge as if the cloud were stretching out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Let a small part of the subject cross the torn edge and rest on the white paper: a car spoiler, a bouquet, or a wing. Just a little overlap is enough. It tells the eye which paper layer sits on top, giving a flat image a sense of depth.
+
+Copy this line:
+
+> Pale fibrous paper with a ragged vertical tear in the centre; inside the opening, build a geometric layered collage from 2 to 4 colours in the source image. Let a key detail break slightly through the torn edge. Keep generous white space and visible paper texture.
+
+**When to use it:** Use this for photos with crisp outlines and details that reach outward, such as flying birds, a flower-laden bicycle, or a car seen from the side.
+
+**Formerly:** Central Torn-paper Reveal Collage<br>**Keywords:** Central tear · Torn-paper reveal · Geometric colour blocks · Fibrous paper depth · Vast whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 165 prompt.
 
-- **What it looks like:** In the centre of a wide warm-white or pale-grey fibre paper runs one vertical, irregular tear, its deckled edges, curling, paper thickness and soft shadows all visible. Inside the gap is not the original scene but the subject rebuilt from simplified outlines and layered geometric colour blocks, with a key part sometimes poking out past the torn edge. Two to four colours from the photo are brightened, light and clear. Bare paper surrounds the tear, and a few words sit quietly in the white space or beside it.
-- **Keywords:** Central tear · Torn-paper reveal · Geometric colour blocks · Fibrous paper depth · Vast whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

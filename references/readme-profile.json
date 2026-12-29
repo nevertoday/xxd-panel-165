@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 165｜Central Torn-paper Reveal Collage: tears one vertical, irregular rip down the centre of a wide pale fibre-paper sheet, with real deckled edges, curling, layered thickness and soft shadows, and rebuilds the photo's most recognisable subject inside the gap from simplified geometric colour blocks and layered cut shapes, with a key part sometimes breaking out past the torn edge. Light, clear palette of 2–4 brightened colours from the photo on warm white or pale grey paper, very large whitespace and a few quiet words near the tear. Centred layout. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-165 or asks for torn-paper reveal, ripped-paper window or paper-tear collage from a photo.",
+  "skill_description": "XXD Panel 165｜Central Tear · Geometric Colour Collage · Windowed Paper Box: tears one vertical, irregular rip down the centre of a wide pale fibre-paper sheet, with real deckled edges, curling, layered thickness and soft shadows, and rebuilds the photo's most recognisable subject inside the gap from simplified geometric colour blocks and layered cut shapes, with a key part sometimes breaking out past the torn edge. Light, clear palette of 2–4 brightened colours from the photo on warm white or pale grey paper, very large whitespace and a few quiet words near the tear. Centred layout. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-165 or asks for torn-paper reveal, ripped-paper window or paper-tear collage from a photo. Formerly Central Torn-paper Reveal Collage.",
   "short_description": "正中竖裂缝·几何色块拼贴·开窗纸艺匣：在纸面正中撕开一道毛边裂缝，用几何色块在缝里重新拼出照片主体",
   "zh-CN": {
     "name": "正中竖裂缝·几何色块拼贴·开窗纸艺匣",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Central Torn-paper Reveal Collage",
+    "name": "Central Tear · Geometric Colour Collage · Windowed Paper Box",
+    "old_name": "Central Torn-paper Reveal Collage",
+    "open": "Warm white paper covers most of each design, split by a ragged vertical tear down the centre. Inside the opening, the source photo becomes layered blocks of colour.",
+    "points": [
+      {
+        "title": "The words set stillness against motion",
+        "text": "In the waterside gull image, a person in glasses stands with their head lowered while gulls fill the sky. The person stays inside the tear; the gulls fly beyond the paper edge. The words “between flight and silence” on the right name the contrast between movement and stillness.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "Same cloud, new material",
+        "text": "In the smiling cloud image, the tear separates the cloud from its two little black drawn hands. The blue sky and cloud become paper shapes inside the opening, while the hands remain on the white paper. The smile stays the same, and the hands reach over the torn edge as if the cloud were stretching out.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "Let a small part of the subject cross the torn edge and rest on the white paper: a car spoiler, a bouquet, or a wing. Just a little overlap is enough. It tells the eye which paper layer sits on top, giving a flat image a sense of depth.",
+    "trick_prompt": "Pale fibrous paper with a ragged vertical tear in the centre; inside the opening, build a geometric layered collage from 2 to 4 colours in the source image. Let a key detail break slightly through the torn edge. Keep generous white space and visible paper texture.",
+    "when": "Use this for photos with crisp outlines and details that reach outward, such as flying birds, a flower-laden bicycle, or a car seen from the side.",
     "tagline": "Tears a gap down the middle of a pale sheet of paper and reveals the star of your photo inside in geometric colour blocks.",
     "look": "In the centre of a wide warm-white or pale-grey fibre paper runs one vertical, irregular tear, its deckled edges, curling, paper thickness and soft shadows all visible. Inside the gap is not the original scene but the subject rebuilt from simplified outlines and layered geometric colour blocks, with a key part sometimes poking out past the torn edge. Two to four colours from the photo are brightened, light and clear. Bare paper surrounds the tear, and a few words sit quietly in the white space or beside it.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "中央の裂け目から現れる紙コラージュ",
-    "tagline": "淡い色の紙の真ん中を縦に裂き、その隙間から写真の主役が幾何学的な色面で現れます。",
+    "name": "中央の縦の裂け目・幾何学色面のコラージュ・窓あき紙工芸箱",
+    "old_name": "中央の裂け目から現れる紙コラージュ",
+    "open": "画面の大半を、生成り色の厚紙が覆っています。中央には毛羽立った縦の裂け目。元の写真は色のかたまりになり、裂け目の中に隠れています。",
+    "points": [
+      {
+        "title": "文字が動と静を言い表す",
+        "text": "水辺のカモメの写真です。眼鏡をかけた人がうつむいて立ち、空いっぱいにカモメが飛んでいます。絵では人を裂け目の中に残し、カモメを紙の端から飛び出させています。右側には「between flight and silence」とあります。裂け目の内と外にある動と静の対比を、ちょうど言い表しています。",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "素材が変わっても、あの雲",
+        "text": "笑顔の白い雲の絵では、雲と、黒いペンで描いた2つの小さな手が、裂け目の縁で隔てられています。青空と雲は裂け目の中の紙片に置き換わり、小さな手は白い紙の上に残っています。笑顔は変わらず、雲はそのままです。2つの手が白い紙の上で裂け目の縁にかかっていて、雲が紙の端にしがみつき、外へ手を伸ばしているように見えます。",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "モチーフの一部を裂け目から少しだけ出し、白い紙の上に重ねます。車のスポイラー、花束、翼など、毛羽立った縁に少しかかるだけで十分です。この重なりがあると、どちらの紙が上かすぐにわかり、平らな絵に奥行きが生まれます。",
+    "trick_prompt": "淡い色の繊維紙の中央に、縦向きの毛羽立った裂け目を入れる。裂け目の中に、元の画像に使われている2〜4色で幾何学的なレイヤーコラージュを作る。重要な部分は裂け目から少し外へ出してよい。広い余白と紙の質感を残す。",
+    "when": "輪郭がはっきりしていて、外へ伸びる部分のある写真に。飛ぶ鳥、花を積んだ自転車、横向きに停めた車など。",
+    "tagline": "淡い色の紙の中央に縦の裂け目を入れ、写真の主役を幾何学的な色のかたまりで裂け目からのぞかせます。",
     "look": "広い温かい白や薄いグレーの繊維紙の中央に、縦に走る不揃いな裂け目が一本あり、毛羽立った縁、めくれ、紙の厚み、やわらかな影まで見えます。裂け目の中は元の風景ではなく、簡略化した輪郭と重ねた幾何学的な色面で組み直した主役で、要となる部分が裂け目の縁から少しはみ出すこともあります。色は写真から二〜四色を取り、明るく淡く透明感のある色にします。裂け目のまわりには広い紙の余白が残り、言葉は余白や裂け目のそばに静かに少しだけ置きます。",
     "traits": [
       "中央の裂け目",
-      "破れ目から現れる景色",
-      "幾何学的な色面",
-      "紙の繊維と厚み",
-      "大きな余白"
+      "破れた紙からのぞく景色",
+      "幾何学的な色のかたまりで再構成",
+      "紙の繊維が生む厚み",
+      "大きく取った余白"
     ],
     "good": [
       "細い隙間に収まる縦長の主役：立っている人、木、塔、瓶",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "중앙 찢긴 틈의 종이 콜라주",
-    "tagline": "연한 종이 한가운데를 세로로 찢고, 그 틈으로 사진 속 주인공이 기하학적 색면으로 드러납니다.",
+    "name": "중앙 세로 틈 · 기하 색면 콜라주 · 창문형 종이 상자",
+    "old_name": "중앙 찢긴 틈의 종이 콜라주",
+    "open": "화면의 절반 이상을 두꺼운 미색 종이가 덮고 있고, 한가운데에는 세로로 거칠게 찢긴 틈이 나 있어요. 원본 사진은 색면으로 바뀌어 그 틈 안에 숨어 있어요.",
+    "points": [
+      {
+        "title": "글자가 움직임과 고요를 갈라요",
+        "text": "물가의 갈매기 그림에서는 안경 쓴 사람이 고개를 숙이고 서 있고, 하늘에는 갈매기가 가득해요. 그림에서는 사람을 틈 안에 남기고 갈매기들은 종이 가장자리 밖으로 날아가요. 오른쪽의 영어 문구 'between flight and silence'가 틈 안팎의 움직임과 고요의 대비를 짚어 줘요.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "재료가 바뀌어도 같은 구름",
+        "text": "웃는 얼굴 구름 그림에서는 구름과 검은 펜으로 그린 두 손이 찢긴 틈으로 나뉘어요. 파란 하늘과 구름은 틈 안의 종이 조각으로 바뀌고, 두 손은 흰 종이에 남아 있어요. 웃는 얼굴은 그대로라 여전히 그 구름이에요. 두 손이 찢긴 틈 밖에 걸쳐 있어, 구름이 종이 가장자리를 붙잡고 손을 뻗는 듯 보여요.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "주요 대상의 일부가 찢긴 틈을 넘어 흰 종이 위에 걸치게 해요. 자동차 뒤 날개나 꽃다발, 날개처럼요. 거친 가장자리를 조금만 덮어도 눈은 어느 종이가 위에 있고 어느 종이가 아래 있는지 바로 알아차려요. 평평한 그림에 두께감이 생겨요.",
+    "trick_prompt": "연한 색 섬유 종이의 중앙에 세로로 거친 찢김 틈, 틈 안에는 원본 사진의 2~4가지 색을 사용한 기하학적 색면을 층층이 붙인 콜라주, 핵심 부분은 찢긴 가장자리 밖으로 살짝 뻗어 나옴, 넓은 여백과 종이 결 유지",
+    "when": "윤곽이 또렷하고 바깥으로 뻗은 부분이 있는 사진: 나는 새, 꽃을 가득 실은 자전거, 또는 길가에 세워 둔 차.",
+    "tagline": "연한 종이 한가운데를 세로로 거칠게 찢어 틈을 내고, 사진 속 주인공이 기하학적 색면으로 그 틈에서 드러나요.",
     "look": "넓은 따뜻한 흰색 또는 연회색 섬유 종이 한가운데에 세로로 불규칙하게 찢긴 틈이 하나 있고, 보풀 같은 가장자리, 말려 올라간 부분, 종이 두께, 부드러운 그림자가 다 보입니다. 틈 안에는 원래 풍경이 아니라 단순한 윤곽과 겹친 기하학적 색면으로 다시 짠 주인공이 있으며, 핵심 부분이 찢긴 가장자리 밖으로 살짝 나오기도 합니다. 색은 사진에서 두세 가지, 많게는 네 가지를 골라 밝고 연하고 맑게 정리합니다. 틈 주변에는 넓은 빈 종이가 남고, 글은 여백이나 틈 옆에 조용히 조금만 둡니다.",
     "traits": [
       "중앙의 찢긴 틈",
-      "찢어 드러내기",
-      "기하학적 색면",
-      "종이 섬유와 두께",
-      "아주 넓은 여백"
+      "찢은 종이로 장면 드러내기",
+      "기하학적 색면으로 재구성",
+      "종이 섬유의 두께감",
+      "넓은 여백"
     ],
     "good": [
       "좁은 틈에 들어가는 세로로 긴 주인공: 서 있는 사람, 나무, 탑, 병",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "كولاج يكشف المشهد عبر شق ورقي مركزي",
-    "tagline": "يمزّق فتحة في منتصف ورقة فاتحة، ويظهر بطل صورتك داخلها بكتل لونية هندسية.",
+    "name": "شقّ عمودي في الوسط · كولاج هندسي بالألوان · علبة ورقية بنافذة",
+    "old_name": "كولاج يكشف المشهد عبر شق ورقي مركزي",
+    "open": "يغطي الورق السميك بلون العاج معظم الصورة، وفي وسطه شق عمودي ممزق بحواف خشنة. تحولت الصورة الأصلية إلى مساحات لونية تختبئ داخل الشق.",
+    "points": [
+      {
+        "title": "الكلمات تفصل الحركة عن السكون",
+        "text": "في صورة طيور النورس عند الماء، يقف الشخص ذو النظارات مطأطئ الرأس في الصورة الأصلية، والنوارس تملأ السماء. أبقت اللوحة الشخص داخل الشق، بينما حلّقت النوارس خارج حافة الورق. وعلى اليمين كُتبت عبارة «between flight and silence»، وهي تكشف تماماً التباين بين السكون داخل الشق والحركة خارجه.",
+        "sample": "sample-07.png"
+      },
+      {
+        "title": "تغيّرت الخامة، وبقيت السحابة نفسها",
+        "text": "في صورة السحابة البيضاء المبتسمة، يفصل الشق بين السحابة ويديها السوداوين المرسومتين كخطين عريضين. تحولت السماء الزرقاء والسحابة إلى قصاصات ورقية داخل الشق، وبقيت اليدان على الورق الأبيض. لم تتغير الابتسامة؛ إنها السحابة نفسها. تمتد اليدان فوق حافة الشق، فتبدو السحابة كأنها تتشبث بحافة الورق وتمد يديها إلى الخارج.",
+        "sample": "sample-08.png"
+      }
+    ],
+    "trick": "اجعل جزءاً صغيراً من العنصر الرئيسي يتجاوز فتحة التمزق ويستقر على الورق الأبيض: جناح خلفي لسيارة، أو باقة زهور، أو جناح طائر. يكفي أن يغطي الحافة الخشنة قليلاً. هذا التراكب يوضح للعين فوراً أي طبقة ورق فوق الأخرى، ويمنح صورة مسطحة إحساساً بالعمق.",
+    "trick_prompt": "ورق ليفي فاتح ممزق في وسطه بشق عمودي ذي حواف خشنة؛ داخل الشق كولاج هندسي متعدد الطبقات باستخدام 2 إلى 4 ألوان من الصورة الأصلية، مع إمكانية بروز تفاصيل أساسية من فتحة التمزق، وترك مساحات بيضاء واسعة وملمس الورق ظاهراً.",
+    "when": "صور ذات حدود واضحة وتفاصيل بارزة إلى الخارج: طيور محلقة، دراجة محملة بالزهور، أو سيارة تُرى من الجانب.",
+    "tagline": "يحوّل شقّاً في وسط ورقة فاتحة إلى نافذة تكشف بطل الصورة داخلها بكتل هندسية ملوّنة.",
     "look": "في وسط ورقة ليفية واسعة بلون أبيض دافئ أو رمادي فاتح يمتد تمزّق عمودي واحد غير منتظم، تظهر حوافه المنسّلة وتجعّده وسماكة الورق وظلاله الناعمة. ليس داخل الفتحة المشهد الأصلي، بل العنصر معاد البناء من حدود مبسّطة وكتل لونية هندسية متراكبة، وقد يبرز جزء أساسي منه أحياناً خارج حافة التمزق. تُفتَّح من الصورة لونان إلى أربعة ألوان، فاتحة وصافية. يحيط بالتمزق ورق خالٍ، وتقع كلمات قليلة بهدوء في الفراغ أو بجانبه.",
     "traits": [
-      "تمزّق مركزي",
-      "كشف عبر الورق الممزق",
-      "كتل لونية هندسية",
-      "عمق ألياف الورق",
-      "فراغ واسع جداً"
+      "شقّ في الوسط",
+      "كشف المشهد بتمزيق الورق",
+      "إعادة تشكيل بكتل هندسية ملوّنة",
+      "سماكة ألياف الورق",
+      "مساحات بيضاء واسعة"
     ],
     "good": [
       "عناصر طويلة تناسب فتحة ضيقة: شخص واقف، شجرة، برج، زجاجة",
