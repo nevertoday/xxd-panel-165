@@ -1,19 +1,19 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。
+Please turn each photo I upload into a separate, independent high-end design poster. Do not combine multiple images; output each photo separately. Use an overall 3:4 portrait composition, with the upper and lower areas strictly equal in height at 1:1, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体身份、结构、姿态、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术杂志与展览图像质感。为适配画幅，可自然扩展环境背景，但不得拉伸、扭曲或改变主体。
+Keep the original photo in the upper half, preserving the subject's identity, structure, pose, authentic texture, natural lighting and shadows, and original colour mood. Apply only light, refined colour grading to give it the quality of an art magazine and exhibition imagery. The surrounding background may be extended naturally to fit the format, but do not stretch or distort the subject or change it.
 
-下半部分只提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，重构为**中心构图的撕纸镂空式数字拼贴**。不要完整复制照片，不要逐物转绘，不要保留大部分背景；主动删去无关细节，只保留最能代表原物的结构、走势和视觉记忆点。
+In the lower half, extract only the photo's most recognisable **subject, outline, structure, pose and narrative relationships**, and reconstruct them as a **centrally composed digital collage in a torn-paper cut-out style**. Do not copy the photo in full, redraw each object one by one, or retain most of the background. Actively remove irrelevant details, keeping only the structure, visual flow and visual cues that best represent the original subject.
 
-下半部分采用**中心构图**：在大面积浅色纤维纸背景中央设置一道**纵向、不规则、有真实毛边与厚度的撕裂裂缝**，裂缝本身就是画面的核心视觉。裂缝内部的内容不是写实场景，而是将主体用**概括的几何色块、简化轮廓和分层拼贴**重新组织，形成更克制、更抽象、但仍然一眼可识别的重构画面。必要的关键部分可以**局部突破裂缝边缘向外延伸**，形成更有张力的穿出感，但仍保持整体克制。
+Use a **central composition** in the lower half: in the centre of a large area of pale fibrous paper, create a **vertical, irregular tear with realistic ragged edges and thickness**. The tear itself is the central visual feature. The content inside the opening is not a realistic scene; instead, reorganise the subject using **simplified geometric colour shapes, simplified outlines and layered collage**, forming a more restrained and abstract reconstructed image that is still recognisable at a glance. Necessary key parts may **extend locally beyond the torn edge**, creating a more dynamic sense of breaking through while keeping the overall image restrained.
 
-哪怕原图构图差、背景乱、主体小，也要主动重新做美术判断，通过**删减、重组、裁切、尺度变化和留白**把它救成一张成立的作品，真正重新导演画面，而不是照搬原图。
+Even if the original image has poor composition, a cluttered background or a small subject, actively make new artistic decisions and use **subtraction, reorganisation, cropping, changes of scale and white space** to make it into a successful piece. Truly direct the image anew instead of copying the original.
 
-画面必须保留**超大量有意识的留白**。留白不是空背景，而是与中央裂缝、内部色块主体和少量辅助元素共同构成呼吸感、空间感与停顿感。整体宁可少，不要满，以中心裂缝和少量高价值图形建立高级秩序。
+The image must retain **an exceptionally large amount of intentional white space**. The white space is not an empty background: together with the central tear, the subject made from colour shapes inside it and a small number of supporting elements, it creates a sense of breathing room, space and pause. Err on the side of less rather than more, establishing a refined order through the central tear and a few visually significant graphic elements.
 
-材质强调**纸艺触感**：保留纸纹、纤维、毛边、卷曲、层叠厚度和柔和阴影，使裂缝和纸面具有真实可触摸的质感。整体是高级数字拼贴，而不是手工成品照。避免光滑矢量、廉价 3D、照片滤镜和过度写实。
+Emphasise a **paper-craft feel**: retain the paper grain, fibres, ragged edges, curling, layered thickness and soft shadows, so that the tear and paper surface feel real and tactile. The result is a refined digital collage, not a photograph of a handmade object. Avoid smooth vector graphics, cheap 3D, photo filters and excessive realism.
 
-配色从上方照片中提取 **2–4 种最有气质、最有生命力的颜色**重新调制，整体偏**浅色、清透、克制、雅致**。以大面积暖白、米白、浅灰白作为纸面主色，裂缝内部用少量提亮、提纯、去灰后的综合色块重构主体，避免灰脏、发旧、杂乱和廉价高饱和。
+Extract **2–4 of the most characterful and lively colours** from the photo above and rework them. Keep the overall palette **pale, clear, restrained and elegant**. Use large areas of warm white, off-white and pale grey-white as the main paper colour. Inside the tear, use a small number of colour shapes with increased brightness and colour purity and reduced greyness to reconstruct the subject. Avoid muddy greys, an aged look, clutter, a cheap appearance and excessive saturation.
 
-文字只作极少量编辑性介入，不限制语种。可根据主体、地点、动作、情绪或意象，自由生成少量字词或短句，安静地落在留白区域或裂缝附近，与图形形成精致的图文关系，不做商业标题堆砌。
+Use text only as a very limited editorial intervention, with no restriction on language. Based on the subject, location, action, emotion or imagery, freely generate a small number of words or short phrases. Place them quietly in the white space or near the tear, forming a refined relationship between text and image. Do not pile up commercial headlines.
 
-整体呈现**中心裂缝、几何色块重构、撕纸揭景、纸艺触感、超大量留白与编辑式排版**共同构成的高级视觉效果。避免完整转绘、背景保留过多、画面填满、复杂堆积、卡通感、强 3D 感和模板化效果。
+Create an overall refined visual effect through the combination of **a central tear, geometric colour-shape reconstruction, a scene revealed through torn paper, a paper-craft feel, an exceptionally large amount of white space and editorial layout**. Avoid redrawing the image in full, retaining too much background, filling the image, complex accumulation, a cartoon feel, a strong 3D feel and a templated effect.
